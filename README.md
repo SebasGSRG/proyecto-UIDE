@@ -175,8 +175,5 @@ Estos diagramas sirven como referencia para relacionar el diseño lógico con la
 
 ## 10. Autor
 
-**Estudiante:** [Tu nombre]  
-**Asignatura:** [Nombre de la asignatura]  
-**Docente:** [Nombre del docente]  
-**Institución:** [Nombre de la institución]  
-**Fecha:** [Fecha de entrega]
+**Estudiante:** Giancarlos Sebastián Rivera Guamangallo   
+**Asignatura:** Logica de Programación  
